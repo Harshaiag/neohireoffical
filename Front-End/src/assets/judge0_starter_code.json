@@ -1,0 +1,170 @@
+{
+  "python": {
+    "language_id": 100,
+    "name": "Python (3.12.5)",
+    "monaco_language": "python",
+    "stub": "import sys\n\ndef solve(input_data):\n    # Write your logic here\n    return \"\"\n\nif __name__ == '__main__':\n    input_data = sys.stdin.read().strip()\n    print(solve(input_data))"
+  },
+  "java": {
+    "language_id": 91,
+    "name": "Java (JDK 17.0.6)",
+    "monaco_language": "java",
+    "stub": "public class Main {\n    public static String solve(String inputData) {\n        // Write your logic here\n        return \"\";\n    }\n\n    public static void main(String[] args) throws Exception {\n        String inputData = new String(System.in.readAllBytes()).trim();\n        System.out.println(solve(inputData));\n    }\n}"
+  },
+  "cpp": {
+    "language_id": 105,
+    "name": "C++ (GCC 14.1.0)",
+    "monaco_language": "cpp",
+    "stub": "#include <iostream>\n#include <string>\n#include <iterator>\nusing namespace std;\n\nstring solve(string input_data) {\n    // Write your logic here\n    return \"\";\n}\n\nint main() {\n    string input_data(istreambuf_iterator<char>(cin), {});\n    while (!input_data.empty() && (input_data.back() == '\\n' || input_data.back() == '\\r' || input_data.back() == ' '))\n        input_data.pop_back();\n    cout << solve(input_data) << endl;\n    return 0;\n}"
+  },
+  "c": {
+    "language_id": 103,
+    "name": "C (GCC 14.1.0)",
+    "monaco_language": "c",
+    "stub": "#include <stdio.h>\n#include <string.h>\n\nvoid solve(const char *input_data) {\n    /* Write your logic here */\n    /* Use printf() to output your result */\n    printf(\"\\n\");\n}\n\nint main() {\n    char input_data[65536];\n    size_t total = 0;\n    int c;\n    while ((c = fgetc(stdin)) != EOF && total < sizeof(input_data) - 1) {\n        input_data[total++] = (char)c;\n    }\n    input_data[total] = '\\0';\n    while (total > 0 && (input_data[total-1] == '\\n' || input_data[total-1] == '\\r')) {\n        input_data[--total] = '\\0';\n    }\n    solve(input_data);\n    return 0;\n}"
+  },
+  "csharp": {
+    "language_id": 51,
+    "name": "C# (Mono 6.6.0.161)",
+    "monaco_language": "csharp",
+    "stub": "using System;\n\nclass MainClass {\n    public static string Solve(string inputData) {\n        // Write your logic here\n        return \"\";\n    }\n\n    public static void Main(string[] args) {\n        string inputData = Console.In.ReadToEnd().Trim();\n        Console.WriteLine(Solve(inputData));\n    }\n}"
+  },
+  "javascript": {
+    "language_id": 102,
+    "name": "JavaScript (Node.js 22.08.0)",
+    "monaco_language": "javascript",
+    "stub": "const fs = require('fs');\n\nfunction solve(inputData) {\n    // Write your logic here\n    return \"\";\n}\n\nfunction main() {\n    const input = fs.readFileSync(0, 'utf-8').trim();\n    console.log(solve(input));\n}\n\nmain();"
+  },
+  "typescript": {
+    "language_id": 101,
+    "name": "TypeScript (5.6.2)",
+    "monaco_language": "typescript",
+    "stub": "import * as fs from 'fs';\n\nfunction solve(inputData: string): string {\n    // Write your logic here\n    return \"\";\n}\n\nfunction main() {\n    const input: string = fs.readFileSync(0, 'utf-8').trim();\n    console.log(solve(input));\n}\n\nmain();"
+  },
+  "go": {
+    "language_id": 107,
+    "name": "Go (1.23.5)",
+    "monaco_language": "go",
+    "stub": "package main\n\nimport (\n\t\"fmt\"\n\t\"io\"\n\t\"os\"\n\t\"strings\"\n)\n\nfunc solve(inputData string) string {\n\t// Write your logic here\n\treturn \"\"\n}\n\nfunc main() {\n\tbytes, _ := io.ReadAll(os.Stdin)\n\tinputData := strings.TrimSpace(string(bytes))\n\tfmt.Println(solve(inputData))\n}"
+  },
+  "rust": {
+    "language_id": 108,
+    "name": "Rust (1.85.0)",
+    "monaco_language": "rust",
+    "stub": "use std::io::{self, Read};\n\nfn solve(input_data: &str) -> String {\n    // Write your logic here\n    String::new()\n}\n\nfn main() {\n    let mut input_data = String::new();\n    io::stdin().read_to_string(&mut input_data).unwrap();\n    let input_data = input_data.trim();\n    println!(\"{}\", solve(input_data));\n}"
+  },
+  "kotlin": {
+    "language_id": 111,
+    "name": "Kotlin (2.1.10)",
+    "monaco_language": "kotlin",
+    "stub": "fun solve(inputData: String): String {\n    // Write your logic here\n    return \"\"\n}\n\nfun main() {\n    val inputData = generateSequence(::readLine).joinToString(\"\\n\").trim()\n    println(solve(inputData))\n}"
+  },
+  "ruby": {
+    "language_id": 72,
+    "name": "Ruby (2.7.0)",
+    "monaco_language": "ruby",
+    "stub": "def solve(input_data)\n    # Write your logic here\n    \"\"\nend\n\ninput_data = $stdin.read.strip\nputs solve(input_data)"
+  },
+  "swift": {
+    "language_id": 83,
+    "name": "Swift (5.2.3)",
+    "monaco_language": "swift",
+    "stub": "import Foundation\n\nfunc solve(_ inputData: String) -> String {\n    // Write your logic here\n    return \"\"\n}\n\nvar lines: [String] = []\nwhile let line = readLine() {\n    lines.append(line)\n}\nlet inputData = lines.joined(separator: \"\\n\")\nprint(solve(inputData))"
+  },
+  "php": {
+    "language_id": 98,
+    "name": "PHP (8.3.11)",
+    "monaco_language": "php",
+    "stub": "<?php\n\nfunction solve(string $inputData): string {\n    // Write your logic here\n    return \"\";\n}\n\n$inputData = trim(stream_get_contents(STDIN));\necho solve($inputData) . \"\\n\";"
+  },
+  "scala": {
+    "language_id": 112,
+    "name": "Scala (3.4.2)",
+    "monaco_language": "scala",
+    "stub": "import scala.io.Source\n\nobject Main {\n    def solve(inputData: String): String = {\n        // Write your logic here\n        \"\"\n    }\n\n    def main(args: Array[String]): Unit = {\n        val inputData = Source.fromInputStream(System.in).mkString.trim\n        println(solve(inputData))\n    }\n}"
+  },
+  "dart": {
+    "language_id": 90,
+    "name": "Dart (2.19.2)",
+    "monaco_language": "dart",
+    "stub": "import 'dart:io';\n\nString solve(String inputData) {\n    // Write your logic here\n    return \"\";\n}\n\nvoid main() {\n    final lines = <String>[];\n    String? line;\n    while ((line = stdin.readLineSync()) != null) {\n        lines.add(line!);\n    }\n    final inputData = lines.join('\\n').trim();\n    print(solve(inputData));\n}"
+  },
+  "haskell": {
+    "language_id": 61,
+    "name": "Haskell (GHC 8.8.1)",
+    "monaco_language": "fsharp",
+    "stub": "module Main where\n\nsolve :: String -> String\nsolve inputData =\n    -- Write your logic here\n    \"\"\n\nmain :: IO ()\nmain = do\n    inputData <- getContents\n    putStrLn (solve (trim inputData))\n  where\n    trim = reverse . dropWhile (== '\\n') . reverse"
+  },
+  "r": {
+    "language_id": 99,
+    "name": "R (4.4.1)",
+    "monaco_language": "r",
+    "stub": "solve <- function(input_data) {\n    # Write your logic here\n    return(\"\")\n}\n\ninput_data <- trimws(paste(readLines(con = stdin()), collapse = \"\\n\"))\ncat(solve(input_data), \"\\n\")"
+  },
+  "bash": {
+    "language_id": 46,
+    "name": "Bash (5.0.0)",
+    "monaco_language": "shell",
+    "stub": "#!/bin/bash\n\nsolve() {\n    local input_data=\"$1\"\n    # Write your logic here\n    echo \"\"\n}\n\n# Read all of STDIN to EOF\ninput_data=$(cat)\nsolve \"$input_data\""
+  },
+  "vbnet": {
+    "language_id": 84,
+    "name": "Visual Basic.Net (vbnc 0.0.0.5943)",
+    "monaco_language": "vb",
+    "stub": "Imports System\n\nModule MainModule\n    Function Solve(inputData As String) As String\n        ' Write your logic here\n        Return \"\"\n    End Function\n\n    Sub Main()\n        Dim inputData As String = Console.In.ReadToEnd().Trim()\n        Console.WriteLine(Solve(inputData))\n    End Sub\nEnd Module"
+  },
+  "perl": {
+    "language_id": 85,
+    "name": "Perl (5.28.1)",
+    "monaco_language": "perl",
+    "stub": "use strict;\nuse warnings;\n\nsub solve {\n    my ($input_data) = @_;\n    # Write your logic here\n    return \"\";\n}\n\nmy $input_data = do { local $/; <STDIN> };\nchomp $input_data;\nprint solve($input_data) . \"\\n\";"
+  },
+  "lua": {
+    "language_id": 64,
+    "name": "Lua (5.3.5)",
+    "monaco_language": "lua",
+    "stub": "local function solve(input_data)\n    -- Write your logic here\n    return \"\"\nend\n\nlocal input_data = io.read(\"*all\"):gsub(\"%s+$\", \"\")\nprint(solve(input_data))"
+  },
+  "groovy": {
+    "language_id": 88,
+    "name": "Groovy (3.0.3)",
+    "monaco_language": "java",
+    "stub": "def solve(String inputData) {\n    // Write your logic here\n    return \"\"\n}\n\ndef inputData = System.in.text.trim()\nprintln(solve(inputData))"
+  },
+  "elixir": {
+    "language_id": 57,
+    "name": "Elixir (1.9.4)",
+    "monaco_language": "ruby",
+    "stub": "defmodule Solution do\n    def solve(input_data) do\n        # Write your logic here\n        \"\"\n    end\nend\n\ninput_data = IO.read(:stdio, :all) |> String.trim()\nIO.puts(Solution.solve(input_data))"
+  },
+  "fsharp": {
+    "language_id": 87,
+    "name": "F# (.NET Core SDK 3.1.202)",
+    "monaco_language": "fsharp",
+    "stub": "let solve (inputData: string) : string =\n    // Write your logic here\n    \"\"\n\n[<EntryPoint>]\nlet main _ =\n    let inputData = System.Console.In.ReadToEnd().Trim()\n    printfn \"%s\" (solve inputData)\n    0"
+  },
+  "objective_c": {
+    "language_id": 79,
+    "name": "Objective-C (Clang 7.0.1)",
+    "monaco_language": "objective-c",
+    "stub": "#import <Foundation/Foundation.h>\n\nNSString* solve(NSString *inputData) {\n    // Write your logic here\n    return @\"\";\n}\n\nint main(int argc, const char * argv[]) {\n    @autoreleasepool {\n        NSFileHandle *stdinHandle = [NSFileHandle fileHandleWithStandardInput];\n        NSData *data = [stdinHandle readDataToEndOfFile];\n        NSString *inputData = [[NSString alloc] initWithData:data\n                                                    encoding:NSUTF8StringEncoding];\n        inputData = [inputData stringByTrimmingCharactersInSet:\n                     [NSCharacterSet whitespaceAndNewlineCharacterSet]];\n        printf(\"%s\\n\", [solve(inputData) UTF8String]);\n    }\n    return 0;\n}"
+  },
+  "clojure": {
+    "language_id": 86,
+    "name": "Clojure (1.10.1)",
+    "monaco_language": "clojure",
+    "stub": "(defn solve [input-data]\n    ;; Write your logic here\n    \"\")\n\n(defn -main []\n    (let [input-data (clojure.string/trim (slurp *in*))]\n        (println (solve input-data))))"
+  },
+  "d": {
+    "language_id": 56,
+    "name": "D (DMD 2.089.1)",
+    "monaco_language": "cpp",
+    "stub": "import std.stdio;\nimport std.string;\nimport std.array;\n\nstring solve(string inputData) {\n    // Write your logic here\n    return \"\";\n}\n\nvoid main() {\n    auto app = appender!string;\n    foreach (line; stdin.byLine) {\n        app.put(line);\n        app.put('\\n');\n    }\n    string inputData = app.data.strip();\n    writeln(solve(inputData));\n}"
+  },
+  "ocaml": {
+    "language_id": 65,
+    "name": "OCaml (4.09.0)",
+    "monaco_language": "ml",
+    "stub": "let solve input_data =\n    (* Write your logic here *)\n    \"\"\n\nlet () =\n    let buf = Buffer.create 4096 in\n    (try\n        while true do\n            Buffer.add_string buf (input_line stdin);\n            Buffer.add_char buf '\\n'\n        done\n    with End_of_file -> ());\n    let input_data = String.trim (Buffer.contents buf) in\n    print_endline (solve input_data)"
+  }
+}

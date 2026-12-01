@@ -1,0 +1,9 @@
+env/
+venv/
+__pycache__/
+.git/
+.env
+*.pyc
+proxy_data/
+letsencrypt/
+docker-compose.yaml

@@ -1,0 +1,39 @@
+# docker-compose.yaml
+#
+# Developed with the assistance of Google Gemini (generative AI),
+# in accordance with CO3201 guidelines. AI suggestions were reviewed
+# and verified by the author, including:
+# - Suggesting the volumes mount (/home/ubuntu/ml_cache:/root/.cache) to persist
+#   the Hugging Face model cache across container restarts on the EC2 AMI,
+#   avoiding a full model re-download on each deployment
+# - Suggesting the healthcheck configuration to monitor the API container's
+#   health status and enable automatic restarts if the API becomes unresponsive
+# - Suggesting the commented-out GPU deploy block using the NVIDIA Container Toolkit
+#   for use with GPU-enabled EC2 instances (e.g. g4dn.xlarge)
+
+services:
+  api:
+    image: harshaiag/neohire-api:latest
+    container_name: neohire_api
+    restart: always
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --timeout-keep-alive 65
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - /home/ubuntu/ml_cache:/root/.cache
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    # For GPU support, uncomment the following lines and ensure you have the NVIDIA Container Toolkit installed
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
