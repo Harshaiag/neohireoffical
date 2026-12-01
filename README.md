@@ -2,7 +2,7 @@
 
 A full-stack recruitment platform built as a final-year Computer Science dissertation project. NeoHire combines semantic CV scoring using a publicly available LoRA-adapted transformer model (shashu2325/resume-job-matcher-lora, MIT Licence) with immediate, browser-based technical assessments. Code submissions are executed remotely via Judge0, and assessment integrity is maintained through webcam liveness detection running entirely on the client, with no third-party invigilation software required.
 
-The live deployment is accessible at [neohire.me](https://neohire.me).
+neohire.me is currently offline/archived
 
 ---
 
